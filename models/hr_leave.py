@@ -14,7 +14,7 @@ class HrLeave(models.Model):
     )
 
     def action_validate(self, check_state=True):
-        res = super().action_validate(check_state=check_state)
+        res = super().action_validate()
         self._record_fifo_consumptions()
         return res
 
